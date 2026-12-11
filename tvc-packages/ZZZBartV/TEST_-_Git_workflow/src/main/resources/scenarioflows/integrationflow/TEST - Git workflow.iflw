@@ -141,7 +141,7 @@
                 <dc:Bounds height="32.0" width="32.0" x="703.0" y="142.0"/>
             </bpmndi:BPMNShape>
             <bpmndi:BPMNShape bpmnElement="StartEvent_2" id="BPMNShape_StartEvent_2">
-                <dc:Bounds height="32.0" width="32.0" x="318.0" y="126.0"/>
+                <dc:Bounds height="32.0" width="32.0" x="314.0" y="163.0"/>
             </bpmndi:BPMNShape>
             <bpmndi:BPMNShape bpmnElement="Participant_2" id="BPMNShape_Participant_2">
                 <dc:Bounds height="140.0" width="100.0" x="900.0" y="100.0"/>
@@ -153,8 +153,8 @@
                 <dc:Bounds height="220.0" width="569.0" x="250.0" y="60.0"/>
             </bpmndi:BPMNShape>
             <bpmndi:BPMNEdge bpmnElement="SequenceFlow_3" id="BPMNEdge_SequenceFlow_3" sourceElement="BPMNShape_StartEvent_2" targetElement="BPMNShape_EndEvent_2">
-                <di:waypoint x="349.5" xsi:type="dc:Point" y="142.0"/>
-                <di:waypoint x="528.75" xsi:type="dc:Point" y="142.0"/>
+                <di:waypoint x="345.5" xsi:type="dc:Point" y="179.0"/>
+                <di:waypoint x="528.75" xsi:type="dc:Point" y="179.0"/>
                 <di:waypoint x="528.75" xsi:type="dc:Point" y="158.0"/>
                 <di:waypoint x="703.5" xsi:type="dc:Point" y="158.0"/>
             </bpmndi:BPMNEdge>
